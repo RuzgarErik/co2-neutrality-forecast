@@ -1,0 +1,224 @@
+iso_code,region,eu
+ABW,North America,0
+AFG,Asia,0
+AGO,Africa,0
+AIA,North America,0
+ALB,Europe,0
+AND,Europe,0
+ARE,Asia,0
+ARG,South America,0
+ARM,Asia,0
+ATA,Other,0
+ATG,North America,0
+AUS,Oceania,0
+AUT,Europe,1
+AZE,Asia,0
+BDI,Africa,0
+BEL,Europe,1
+BEN,Africa,0
+BES,Other,0
+BFA,Africa,0
+BGD,Asia,0
+BGR,Europe,1
+BHR,Asia,0
+BHS,North America,0
+BIH,Europe,0
+BLR,Europe,0
+BLZ,North America,0
+BMU,North America,0
+BOL,South America,0
+BRA,South America,0
+BRB,North America,0
+BRN,Asia,0
+BTN,Asia,0
+BWA,Africa,0
+CAF,Africa,0
+CAN,North America,0
+CHE,Europe,0
+CHL,South America,0
+CHN,Asia,0
+CIV,Africa,0
+CMR,Africa,0
+COD,Africa,0
+COG,Africa,0
+COK,Oceania,0
+COL,South America,0
+COM,Africa,0
+CPV,Africa,0
+CRI,North America,0
+CUB,North America,0
+CUW,North America,0
+CXR,Other,0
+CYP,Asia,1
+CZE,Europe,1
+DEU,Europe,1
+DJI,Africa,0
+DMA,North America,0
+DNK,Europe,1
+DOM,North America,0
+DZA,Africa,0
+ECU,South America,0
+EGY,Africa,0
+ERI,Africa,0
+ESP,Europe,1
+EST,Europe,1
+ETH,Africa,0
+FIN,Europe,1
+FJI,Oceania,0
+FRA,Europe,1
+FRO,Europe,0
+FSM,Oceania,0
+GAB,Africa,0
+GBR,Europe,0
+GEO,Asia,0
+GHA,Africa,0
+GIN,Africa,0
+GLP,North America,0
+GMB,Africa,0
+GNB,Africa,0
+GNQ,Africa,0
+GRC,Europe,1
+GRD,North America,0
+GRL,North America,0
+GTM,North America,0
+GUF,South America,0
+GUY,South America,0
+HKG,Asia,0
+HND,North America,0
+HRV,Europe,1
+HTI,North America,0
+HUN,Europe,1
+IDN,Asia,0
+IND,Asia,0
+IRL,Europe,1
+IRN,Asia,0
+IRQ,Asia,0
+ISL,Europe,0
+ISR,Asia,0
+ITA,Europe,1
+JAM,North America,0
+JOR,Asia,0
+JPN,Asia,0
+KAZ,Asia,0
+KEN,Africa,0
+KGZ,Asia,0
+KHM,Asia,0
+KIR,Oceania,0
+KNA,North America,0
+KOR,Asia,0
+KWT,Asia,0
+LAO,Asia,0
+LBN,Asia,0
+LBR,Africa,0
+LBY,Africa,0
+LCA,North America,0
+LIE,Europe,0
+LKA,Asia,0
+LSO,Africa,0
+LTU,Europe,1
+LUX,Europe,1
+LVA,Europe,1
+MAC,Asia,0
+MAR,Africa,0
+MCO,Europe,0
+MDA,Europe,0
+MDG,Africa,0
+MDV,Asia,0
+MEX,North America,0
+MHL,Oceania,0
+MKD,Europe,0
+MLI,Africa,0
+MLT,Europe,1
+MMR,Asia,0
+MNE,Europe,0
+MNG,Asia,0
+MOZ,Africa,0
+MRT,Africa,0
+MSR,North America,0
+MTQ,North America,0
+MUS,Africa,0
+MWI,Africa,0
+MYS,Asia,0
+MYT,Africa,0
+NAM,Africa,0
+NCL,Oceania,0
+NER,Africa,0
+NGA,Africa,0
+NIC,North America,0
+NIU,Oceania,0
+NLD,Europe,1
+NOR,Europe,0
+NPL,Asia,0
+NRU,Oceania,0
+NZL,Oceania,0
+OMN,Asia,0
+PAK,Asia,0
+PAN,North America,0
+PER,South America,0
+PHL,Asia,0
+PLW,Oceania,0
+PNG,Oceania,0
+POL,Europe,1
+PRK,Asia,0
+PRT,Europe,1
+PRY,South America,0
+PSE,Asia,0
+PYF,Oceania,0
+QAT,Asia,0
+REU,Africa,0
+ROU,Europe,1
+RUS,Europe,0
+RWA,Africa,0
+SAU,Asia,0
+SDN,Africa,0
+SEN,Africa,0
+SGP,Asia,0
+SHN,Africa,0
+SLB,Oceania,0
+SLE,Africa,0
+SLV,North America,0
+SMR,Europe,0
+SOM,Africa,0
+SPM,North America,0
+SRB,Europe,0
+SSD,Africa,0
+STP,Africa,0
+SUR,South America,0
+SVK,Europe,1
+SVN,Europe,1
+SWE,Europe,1
+SWZ,Africa,0
+SXM,North America,0
+SYC,Africa,0
+SYR,Asia,0
+TCA,North America,0
+TCD,Africa,0
+TGO,Africa,0
+THA,Asia,0
+TJK,Asia,0
+TKM,Asia,0
+TLS,Asia,0
+TON,Oceania,0
+TTO,North America,0
+TUN,Africa,0
+TUR,Asia,0
+TUV,Oceania,0
+TWN,Asia,0
+TZA,Africa,0
+UGA,Africa,0
+UKR,Europe,0
+URY,South America,0
+USA,North America,0
+UZB,Asia,0
+VAT,Europe,0
+VCT,North America,0
+VEN,South America,0
+VGB,North America,0
+VNM,Asia,0
+VUT,Oceania,0
+WLF,Oceania,0
+WSM,Oceania,0
+YEM,Asia,0
+ZAF,Africa,0
+ZMB,Africa,0
+ZWE,Africa,0
